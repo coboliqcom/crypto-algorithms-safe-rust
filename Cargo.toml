@@ -1,0 +1,16 @@
+[package]
+name = "crypto-algorithms-safe-rust"
+version = "0.1.0"
+edition = "2021"
+description = "Deterministic #![no_std] Safe Rust port of B-Con/crypto-algorithms (AES, Blowfish, DES/3DES, SHA-256, SHA-1, MD5, MD2, RC4, Base64, ROT-13) with 10/10 passing upstream test suites. Synthesized by DecodeIQ CodeTruth Engine."
+license = "Unlicense"
+repository = "https://github.com/coboliqcom/crypto-algorithms-safe-rust"
+homepage = "https://coboliq.com"
+keywords = ["cryptography", "no-std", "safe-rust", "aes", "sha256"]
+categories = ["cryptography", "no-std"]
+
+[lib]
+name = "crypto_algorithms"
+path = "src/lib.rs"
+
+[dependencies]
